@@ -15,6 +15,7 @@ Yalp 프로젝트 진행 일지 기록입니다.
 <img alt="React" src ="https://img.shields.io/badge/React-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=white"/>
 <img alt="Redux" src ="https://img.shields.io/badge/Redux-764ABC.svg?&style=for-the-badge&logo=Redux&logoColor=white"/>
 <img alt="Storybook" src ="https://img.shields.io/badge/Storybook-FF4785.svg?&style=for-the-badge&logo=StoryBook&logoColor=white"/>
+<img alt="SWR" src ="https://img.shields.io/badge/swr-154881.svg?&style=for-the-badge&logo=swr&logoColor=white"/>
 
 ## 프로젝트 주제
 - [yelp](https://www.yelp.com/)페이지를 클론 코딩 하면서 성능을 개선합니다.
@@ -36,6 +37,7 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 > - 코드 최적화
 > - Source map
 > - Lazy Loading (Infinite Scroll)
+> - SWR (stale-while-revalidate)
 
 3. 웹 접근성
 
@@ -44,6 +46,11 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 > - Yelp Backend API
 > - Intersection Observer API
 > - more...
+
+## 와이어프레임
+
+- [피그마를 통한 시연](https://www.figma.com/file/c8Zc9mgNi98zb33cjk6G4K/Yalp?node-id=0%3A1)
+
 
 ## 컨벤션
 
@@ -62,15 +69,44 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 |chore| 패키지 매니저 등 빌드 관련 설정 수정|
 |test| 테스트 코드 추가|
 
+### 2. [PR에 대한 컨벤션]
+
+`git commit`
+
+```
+[type]: [subject] - [Issue #num]
+
+[body]
+```
+[type] : commit의 타입
+
+[subject] : commit의 제목
+
+[body] : commit의 내용
+
+[Issue] : 이슈 연결
+
+### Issue#num
+
+```
+- Issue #13    # 평소 커밋시 사용 - 기능에 해당하는 이슈에 연결 
+
+- Close #14    # 이슈를 닫을 때 (일반 개발 이슈)
+- Fix #15    # 이슈를 닫을 때 (버그 픽스 이슈)
+- Resolve #16    # 문의나 요청 사항 대응
+```
+
 ### 2. Github Issues와 Projects 활용
 
-> - Issues는 컴포넌트 단위로 남깁니다.
+> - Issues는 **컴포넌트 단위**로 남깁니다.
 > - 컴포넌트를 생성하면서 해야할 일들을 check list 형태로 작성합니다.
 
+### 3. MileStone (Sprint 일정) 
 
-## 와이어프레임
+> - (Sprint 1) TypeScript, Redux 등 기술 습득 및 주요 컴포넌트 View 제작 완료
+> - (Sprint 2) 주요 API(Yelp 등) 연동 및 컴포넌트 기능 구현 완료 
+> - (Sprint 3) 성능 최적화
 
-- [피그마를 통한 시연](https://www.figma.com/file/c8Zc9mgNi98zb33cjk6G4K/Yalp?node-id=0%3A1)
 
 ## 데일리 루틴
 
@@ -81,7 +117,7 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 |12:00 ~ 13:00|점심|
 |13:00 ~ 18:00|기능 구현 및 학습|
 |18:00 ~ 19:00|저녁|
-|19:00 ~ 21:00|코드 리뷰 및 이슈 공유|
+|19:00 ~ 22:00|코드 리뷰 및 이슈 공유|
 
 ### 주말
 - 금요일 코드 리뷰 시간에 주말 동안 해결할 기술 부채를 계획합니다.
