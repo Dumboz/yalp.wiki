@@ -8,6 +8,14 @@ Yalp 프로젝트 진행 일지 기록입니다.
 |윤석규|강희|박지영|손원재|
 |[dbstjrrb12](https://github.com/dbstjrrb12)|[kheeyaa](https://github.com/kheeyaa)|[kkdd0757](https://github.com/kkdd0757)|[sonwonjae](https://github.com/sonwonjae)|
 
+## 기술 스택 
+<img alt="TypeScript" src ="https://img.shields.io/badge/typescript-3178C6.svg?&style=for-the-badge&logo=typescript&logoColor=black"/>
+<img alt="Html5" src ="https://img.shields.io/badge/html5-E34F26.svg?&style=for-the-badge&logo=html5&logoColor=black"/>
+<img alt="styledComponents" src ="https://img.shields.io/badge/styledComponents-DB7093.svg?&style=for-the-badge&logo=styledComponents&logoColor=white"/>
+<img alt="React" src ="https://img.shields.io/badge/React-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=white"/>
+<img alt="Redux" src ="https://img.shields.io/badge/Redux-764ABC.svg?&style=for-the-badge&logo=Redux&logoColor=white"/>
+<img alt="Storybook" src ="https://img.shields.io/badge/Storybook-FF4785.svg?&style=for-the-badge&logo=StoryBook&logoColor=white"/>
+
 ## 프로젝트 주제
 - [yelp](https://www.yelp.com/)페이지를 클론 코딩 하면서 성능을 개선합니다.
 
@@ -59,14 +67,6 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 > - Issues는 컴포넌트 단위로 남깁니다.
 > - 컴포넌트를 생성하면서 해야할 일들을 check list 형태로 작성합니다.
 
-
-## 기술 스택 
-<img alt="TypeScript" src ="https://img.shields.io/badge/typescript-3178C6.svg?&style=for-the-badge&logo=typescript&logoColor=black"/>
-<img alt="Html5" src ="https://img.shields.io/badge/html5-E34F26.svg?&style=for-the-badge&logo=html5&logoColor=black"/>
-<img alt="styledComponents" src ="https://img.shields.io/badge/styledComponents-DB7093.svg?&style=for-the-badge&logo=styledComponents&logoColor=white"/>
-<img alt="React" src ="https://img.shields.io/badge/React-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=white"/>
-<img alt="Redux" src ="https://img.shields.io/badge/Redux-764ABC.svg?&style=for-the-badge&logo=Redux&logoColor=white"/>
-<img alt="Storybook" src ="https://img.shields.io/badge/Storybook-FF4785.svg?&style=for-the-badge&logo=StoryBook&logoColor=white"/>
 
 ## 와이어프레임
 
