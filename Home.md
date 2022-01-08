@@ -82,7 +82,7 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 
 [Issue] : 이슈 연결
 
-### 2. [PR에 대한 컨벤션]
+### 2. PR Convention
 ```
 - Issue #13    # 평소 커밋시 사용 - 기능에 해당하는 이슈에 연결 
 - Close #14    # 이슈를 닫을 때 (일반 개발 이슈)
@@ -90,12 +90,12 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 - Resolve #16    # 문의나 요청 사항 대응
 ```
 
-### 2. Github Issues와 Projects 활용
+### 3. Github Issues와 Projects 활용
 
 > - Issues는 **컴포넌트 단위**로 남깁니다.
 > - 컴포넌트를 생성하면서 해야할 일들을 check list 형태로 작성합니다.
 
-### 3. MileStone (Sprint 일정) 
+### 4. MileStone (Sprint 일정) 
 
 > - (Sprint 1) TypeScript, Redux 등 기술 습득 및 주요 컴포넌트 View 제작 완료
 > - (Sprint 2) 주요 API(Yelp 등) 연동 및 컴포넌트 기능 구현 완료 
