@@ -68,7 +68,9 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 <img alt="Redux" src ="https://img.shields.io/badge/Redux-764ABC.svg?&style=for-the-badge&logo=Redux&logoColor=white"/>
 <img alt="Storybook" src ="https://img.shields.io/badge/Storybook-FF4785.svg?&style=for-the-badge&logo=StoryBook&logoColor=white"/>
 
-## [와이어프레임](https://www.figma.com/file/c8Zc9mgNi98zb33cjk6G4K/Yalp?node-id=0%3A1)
+## 와이어프레임
+
+- [피그마를 통한 시연](https://www.figma.com/file/c8Zc9mgNi98zb33cjk6G4K/Yalp?node-id=0%3A1)
 
 ## 데일리 루틴
 
