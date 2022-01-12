@@ -9,7 +9,7 @@ Yalp 프로젝트 진행 일지 기록입니다.
 |[dbstjrrb12](https://github.com/dbstjrrb12)|[kheeyaa](https://github.com/kheeyaa)|[kkdd0757](https://github.com/kkdd0757)|[sonwonjae](https://github.com/sonwonjae)|
 
 ## 기술 스택 
-<img alt="TypeScript" src ="https://img.shields.io/badge/typescript-3178C6.svg?&style=for-the-badge&logo=typescript&logoColor=black"/>
+<img alt="JavaScript" src ="https://img.shields.io/badge/javascript-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=black"/>
 <img alt="Html5" src ="https://img.shields.io/badge/html5-E34F26.svg?&style=for-the-badge&logo=html5&logoColor=black"/>
 <img alt="styledComponents" src ="https://img.shields.io/badge/styledComponents-DB7093.svg?&style=for-the-badge&logo=styledComponents&logoColor=white"/>
 <img alt="React" src ="https://img.shields.io/badge/React-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=white"/>
@@ -20,12 +20,35 @@ Yalp 프로젝트 진행 일지 기록입니다.
 ## 프로젝트 주제
 - [yelp](https://www.yelp.com/)페이지를 클론 코딩 하면서 성능을 개선합니다.
 
+### 서비스 소개 및 분석 
+
+
+### 주요 기능 소개 
+1. ... 
+> - 기능 설명 
+
+2. ...
+> - 기능 설명 
+
+3. ...
+> - 기능 설명 
+
+### 역할 분배  
+
+|이름|역할|
+|---|---|
+|윤석규||
+|강희||
+|박지영||
+|손원재||
+
+
 ### yelp 페이지를 선택한 이유
 yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같은 다양한 목표를 달성하기 위한 방법을 고민해볼 수 있을 것이라 판단하여 선택하였습니다.
 
 ## 프로젝트 목표
 
-1. 컴포넌트 단위 개발
+1. 컴포넌트 단위 개발 ([분리기준](...))
 > - 재사용성 
 > - 관심사의 분리
 
@@ -40,17 +63,17 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 > - SWR (stale-while-revalidate)
 
 3. 웹 접근성
+> - 키보드 접근성 준수 
+> - WAI ARIA를 통해 스크린 리더 지원
 
 4. API 사용
 > - Google Map API
 > - Yelp Backend API
 > - Intersection Observer API
-> - more...
 
 ## 와이어프레임
 
 - [피그마를 통한 시연](https://www.figma.com/file/c8Zc9mgNi98zb33cjk6G4K/Yalp?node-id=0%3A1)
-
 
 ## 컨벤션
 
@@ -100,7 +123,6 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 > - (Sprint 1) TypeScript, Redux 등 기술 습득 및 주요 컴포넌트 View 제작 완료
 > - (Sprint 2) 주요 API(Yelp 등) 연동 및 컴포넌트 기능 구현 완료 
 > - (Sprint 3) 성능 최적화
-
 
 ## 데일리 루틴
 
