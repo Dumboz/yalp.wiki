@@ -28,6 +28,8 @@
 
 ### 강희
 
+- `Rating`컴포넌트에 `useRef`, `useCallback` 로직 수정하기
+
 ### 손원재
 
 - Yelp API 확인해서 넘겨주는 정보 확인하기
