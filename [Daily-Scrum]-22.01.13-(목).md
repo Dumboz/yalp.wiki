@@ -4,6 +4,20 @@
 
 ### 손원재
 
+- initSVG 추가할 svg 추가
+  - fillstar
+  - leftarrow
+  - rightarrow
+
+- Comment 컴포넌트 수정
+  - `title` 타입을 `string`에 필수로 지정
+
+- CommentList 컴포넌트 로직 수정
+  - CommentList 내에서는 반드시 `Comment` 컴포넌트를 사용하도록 제한
+
+- Servie 컴포넌트 제작
+  - 생김새는 `Comment`와 비슷하지만 역할과 조금의 생김새 차이가 있어 따로 제작
+
 ### 박지영
 
 ### 윤석규
@@ -13,6 +27,7 @@
 ### 강희
 
 ### 손원재
+- `CommentList` 하나만 있는 경우도 가능하도록 추가
 
 ### 박지영
 
@@ -35,7 +50,6 @@
 - Yelp API 확인해서 넘겨주는 정보 확인하기
   - 날짜별 오픈 정보
   - 현재 오픈 정보
-- `CommentList` 하나만 있는 경우도 가능하도록 추가
 
 ### 박지영
 
