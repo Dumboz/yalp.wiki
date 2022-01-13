@@ -1,6 +1,13 @@
 ## 1. 어제 한 일
 
 ### 강희
+- Star 컴포넌트
+  - propTypes oneOf 추가
+  - props width 추가
+- Rating 컴포넌트 
+  - proTypes oneOf, 사용자 정의 함수(range0to5) 추가
+  - Text 컴포넌트 추가
+- GlobalStyle reset css 추가
 
 ### 손원재
 
@@ -20,7 +27,14 @@
 
 ### 박지영
 
+- arrow button 추가
+- Tags 추가
+- PriceFilterButton 로직 수정
+
 ### 윤석규
+
+- selection 버튼 접근성 추가
+- selection
 
 ## 2. 코드 리뷰
 
@@ -43,7 +57,11 @@
 
 ### 강희
 
-- `Rating`컴포넌트에 `useRef`, `useCallback` 로직 수정하기
+- `Rating` 컴포넌트에 `useRef`, `useCallback` 로직 수정하기
+- px을 px2rem으로 수정
+- `Button` 컴포넌트 기능 추가
+- `Text` 컴포넌트 분할
+- 스토리북코드 추가
 
 ### 손원재
 
