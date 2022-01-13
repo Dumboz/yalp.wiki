@@ -40,12 +40,52 @@
 
 ### 강희
 
+- useCallback, useRef빼기
+- stars.current
+
 ### 손원재
+
+[comment list]
+
 - `CommentList` 하나만 있는 경우도 가능하도록 추가
+- color 변경할 수 있어야할듯
+- $$$ → 스크린 리더가 expensive라고 읽을 수 있어함.
+- aria-label 공부하기
 
 ### 박지영
 
+[filter]
+
+- ~~`$` → boolean임을 알 수 있게 작성하면 좋을듯~~
+    - inexpensive
+    - moderate
+    - pricey
+    - expensive
+- `useReducer` 공부해서 적용해보자.
+    - 석규님이랑 겹치니까 같이 의논해보기
+
+[arrow button]
+
+- `arrow button` → disabled props 추가해야함
+    - 이미지가 first, last child일때
+
+[Tag]
+
+- width height를 받지 말고 padding값을 지정하는 방식으로 변경이 필요
+    - size, margin, padding → utils
+- styled-component로 작성한 컴포넌트는 `styled.js`로 구분함이 필요
+
 ### 윤석규
+
+[checkBox list]
+
+- useReducer, useMemo, React.memo, useCallback 등을 공부해서 리렌더링 방지
+- 지영님의 filter와 형태가 유사함. 회의 필요
+- 옵션 별 모달 창 띄우기
+- 키 트랩 구현하기
+
+
+
 
 ## 3. 오늘 할 일
 
