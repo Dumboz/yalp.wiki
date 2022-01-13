@@ -24,15 +24,15 @@
 
 ### 손원재
 
-- [ ] Yelp API 확인해서 넘겨주는 정보 확인하기
+- Yelp API 확인해서 넘겨주는 정보 확인하기
   - 날짜별 오픈 정보
   - 현재 오픈 정보
 
 ### 박지영
 
-- [ ] PriceFilterButton 로직 가독성이 있게 리팩토링
+- PriceFilterButton 로직 가독성이 있게 리팩토링
   - `useReducer` 사용
-- [ ] arrow버튼 `disabled`상태 추가
-- [ ] `Tag`컴포넌트 `width`, `height` 대신 일관적인 `size`? 같은 `prop`으 사용
+- arrow버튼 `disabled`상태 추가
+- `Tag`컴포넌트 `width`, `height` 대신 일관적인 `size`? 같은 `prop`으 사용
 
 ### 윤석규
