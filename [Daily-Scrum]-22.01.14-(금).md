@@ -28,4 +28,9 @@
 
 ### 박지영
 
+- 석규님과 회의를 통해 `priceFilterButton`에서 useState, userReducer 장단점 파악, 사용 여부 판단 결정
+- `Arrow Button`, `PriceFilterButton`, `Tags` 의 스토리북 만들기
+- 코드 리뷰를 통한 피드백 베이스로 코드 리펙토링하기
+- 기술 로그 작성하기
+
 ### 윤석규
