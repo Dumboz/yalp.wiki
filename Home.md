@@ -16,10 +16,13 @@ Yalp 프로젝트 진행 일지 기록입니다.
 <img alt="Html5" src ="https://img.shields.io/badge/html5-E34F26.svg?&style=for-the-badge&logo=html5&logoColor=black"/>
 <img alt="styledComponents" src ="https://img.shields.io/badge/styledComponents-DB7093.svg?&style=for-the-badge&logo=styledComponents&logoColor=white"/>
 
+## 브라우저 지원 범위 
+- IE를 제외한 최신 브라우저 
+
 ## 프로젝트 주제
 - [yelp](https://www.yelp.com/)페이지를 클론 코딩 하면서 성능을 개선합니다.
 
-### 서비스 소개 및 분석 
+### 서비스 소개
 
 - Yalp 는 지역 기반 레스토랑 검색 및 리뷰 플랫폼입니다. 
 
