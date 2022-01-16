@@ -16,7 +16,7 @@ Yalp 프로젝트 진행 일지 기록입니다.
 <img alt="Html5" src ="https://img.shields.io/badge/html5-E34F26.svg?&style=for-the-badge&logo=html5&logoColor=black"/>
 <img alt="styledComponents" src ="https://img.shields.io/badge/styledComponents-DB7093.svg?&style=for-the-badge&logo=styledComponents&logoColor=white"/>
 
-## 브라우저 지원 범위 
+### 브라우저 지원 범위 
 - IE를 제외한 최신 브라우저 
 
 ## 프로젝트 주제
@@ -63,7 +63,7 @@ yelp 기존의 페이지를 클론 하며 성능을 개선하면, 아래와 같�
 > - Yelp Backend API
 > - Intersection Observer API
 
-### 주요 기능 소개 
+## 주요 기능 소개 
 
 1. 헤더
 
