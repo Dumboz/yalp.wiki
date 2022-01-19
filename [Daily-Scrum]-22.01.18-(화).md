@@ -15,6 +15,9 @@
 - onAutocomplete (with datalist)
 - onSubmit (-> url query를 변경해주어야함. 아직 진행중)
 
+2. Redux
+- store 폴더 생성, businesses state 관리 로직 작성
+
 ## 손원재
 
 ## 윤석규
