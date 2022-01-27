@@ -19,3 +19,7 @@
 - 기술 로그 작성하기
 
 ## 윤석규
+
+- 지영님과 회의를 통해 `priceFilterButton`에서 useState, userReducer 장단점 파악, 사용 여부 판단 결정
+- storybook 컴포넌트에 도입 
+- selection 컴포넌트를 이용해 반응형에 사용할 FilterButton 모달 구현 
