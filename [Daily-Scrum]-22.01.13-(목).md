@@ -34,7 +34,7 @@
 ### 윤석규
 
 - selection 버튼 접근성 추가
-- selection
+- selection 체크박스 / 라디오 타입에 따라 check 상태 변경 하기 
 
 ## 2. 코드 리뷰
 
