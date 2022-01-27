@@ -25,3 +25,7 @@
 - 추후 API와 연동하고 상태관리 라이브러리를 통해 제어할 예정
 
 ## 윤석규
+
+- FilterButton 클릭 시, FilterModal 표시하기 
+- FilterButton 클릭 시, css 변경 
+- CommentList 컴포넌트를 이용해 Filter 옵션 선택 시 FilterButton 코멘트 변경하기 
