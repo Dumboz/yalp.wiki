@@ -6,6 +6,8 @@
 - Modal
 
 ## 손원재
+- RestaurantCard에서 사용하는 id와 review 정보를 lazy 하게 loading
+- map 컴포넌트 제작
 
 ## 윤석규
 
