@@ -1,5 +1,5 @@
 ## 공통
-- Warning 해결 
+- Warning 해결 [#107 issue](https://github.com/Dumboz/yalp/issues/107)
 
 ## 강희
 - Modal: 뒤 영역 스크롤 장비
