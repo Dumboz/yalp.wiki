@@ -8,6 +8,9 @@
 - SearchPage: 검색 결과 없는 경우 추가
 
 ## 손원재
+- DetailPage location & Hours 제공
+- DetailPage layout 수정
+- location 사진 정보 받아오기
 
 ## 윤석규
 
