@@ -13,7 +13,9 @@
 # 오늘 할 일
 
 ## 윤석규
-
+- FilterModal 키보드 트랩 제공 
+- FilterModal 컴포넌트 상태 관리 로직 고민 
+- FilterModal 과 FilterButton 연결 하기 
 ---
 
 ## 강희
