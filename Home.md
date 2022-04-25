@@ -3,10 +3,10 @@ Yalp 프로젝트 진행 일지 기록입니다.
 
 ## Team Members
 
-|Leader|Member|Member|Member|
-|------|---|---|---|
-|윤석규|강희|박지영|손원재|
-|[dbstjrrb12](https://github.com/dbstjrrb12)|[kheeyaa](https://github.com/kheeyaa)|[kkdd0757](https://github.com/kkdd0757)|[sonwonjae](https://github.com/sonwonjae)|
+|Leader|Member|Member|
+|------|---|---|
+|윤석규|강희|손원재|
+|[dbstjrrb12](https://github.com/dbstjrrb12)|[kheeyaa](https://github.com/kheeyaa)|[sonwonjae](https://github.com/sonwonjae)|
 
 ## 기술 스택 
 <img alt="React" src ="https://img.shields.io/badge/React-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=white"/>
@@ -32,7 +32,6 @@ Yalp 프로젝트 진행 일지 기록입니다.
 |---|---|
 |윤석규|필터 기능|
 |강희|검색 기능|
-|박지영|지도 기능|
 |손원재|리뷰, 식당정보 기능|
 
 ### yelp 페이지를 선택한 이유
